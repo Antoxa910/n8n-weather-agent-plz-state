@@ -1,5 +1,4 @@
-Workflow of the n8n wether_hook
-
-
-
-[weather-agent]{workflow_n8n_wheather_hook}
+# Workflow of the n8n weather-hook
+ 
+ 
+![Weather-Agent-Workflow](workflow_n8n_weather_hook.jpg)
